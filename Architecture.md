@@ -11,3 +11,5 @@
 ![Diagrama de clases](https://github.com/user-attachments/assets/a290834a-328f-4e3c-b6a8-889c6d2f919c)
 
 # Entity Relationship Diagram (MER)
+<img width="803" height="873" alt="image" src="https://github.com/user-attachments/assets/e2306df2-5490-4f7c-8ade-d8c0e27fb9a1" />
+
