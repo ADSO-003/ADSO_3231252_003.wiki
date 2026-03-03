@@ -13,3 +13,7 @@
 # Entity Relationship Diagram (MER)
 <img width="803" height="873" alt="image" src="https://github.com/user-attachments/assets/e2306df2-5490-4f7c-8ade-d8c0e27fb9a1" />
 
+#Context Diagram (C4 - Level 1)
+<img width="778" height="747" alt="image" src="https://github.com/user-attachments/assets/c63beee1-21ca-42a9-990d-8a4c9a147bc9" />
+
+
