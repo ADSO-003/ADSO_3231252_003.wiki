@@ -3,3 +3,6 @@
 
 # Component Diagram
 <img width="649" height="600" alt="Captura de pantalla 2026-03-03 065102" src="https://github.com/user-attachments/assets/0a1e6f96-f4d1-42c9-adac-d40b36668438" />
+
+# Deployment Diagram
+<img width="880" height="665" alt="Diagrama de Despliegue" src="https://github.com/user-attachments/assets/939ad8e9-9fa3-4fd6-963f-f9aadb160a7d" />
