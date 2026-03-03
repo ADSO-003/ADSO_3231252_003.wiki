@@ -1,1 +1,5 @@
-# Software Architecture Diagram
+# Software Architecture Diagram 
+<img width="672" height="473" alt="Captura de pantalla 2026-03-03 065043" src="https://github.com/user-attachments/assets/84ec96ce-49bf-4ca5-b0bb-7433341169c2" />
+
+# Component Diagram
+<img width="649" height="600" alt="Captura de pantalla 2026-03-03 065102" src="https://github.com/user-attachments/assets/0a1e6f96-f4d1-42c9-adac-d40b36668438" />
