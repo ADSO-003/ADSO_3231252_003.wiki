@@ -6,3 +6,6 @@
 
 # Deployment Diagram
 <img width="880" height="665" alt="Diagrama de Despliegue" src="https://github.com/user-attachments/assets/939ad8e9-9fa3-4fd6-963f-f9aadb160a7d" />
+
+# Class Diagram
+![Diagrama de clases](https://github.com/user-attachments/assets/a290834a-328f-4e3c-b6a8-889c6d2f919c)
