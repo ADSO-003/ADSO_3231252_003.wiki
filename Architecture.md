@@ -9,3 +9,5 @@
 
 # Class Diagram
 ![Diagrama de clases](https://github.com/user-attachments/assets/a290834a-328f-4e3c-b6a8-889c6d2f919c)
+
+# Entity Relationship Diagram (MER)
