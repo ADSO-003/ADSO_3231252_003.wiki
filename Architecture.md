@@ -14,7 +14,57 @@
 <img width="803" height="873" alt="image" src="https://github.com/user-attachments/assets/e2306df2-5490-4f7c-8ade-d8c0e27fb9a1" />
 
 # Context Diagram (C4 - Level 1)
-<img width="659" height="435" alt="image" src="https://github.com/user-attachments/assets/7dd24054-a298-40ae-aa89-c8765638a7d4" />
+<img width="818" height="710" alt="image" src="https://github.com/user-attachments/assets/978ddc7a-1a33-4863-aa79-990d062992a2" />
+
+
+# Sequence Diagram / User Log
+<img width="1297" height="755" alt="image" src="https://github.com/user-attachments/assets/bfd99c9a-3de0-479b-9860-7552458a15e6" />
+
+1. “Enter registration details (email, password)”
+
+2. “POST /registration (email, password)”
+
+3. “Check if email exists”
+
+4. “Email available”
+
+5. “Save user”
+
+6. “User created successfully”
+
+7. “HTTP 201 – User created”
+
+8. “Registration successful”
+
+# Sequence diagram / Stay payment
+<img width="1253" height="701" alt="image" src="https://github.com/user-attachments/assets/8b3d1cc3-ff38-401c-9ff4-d84285901d78" />
+
+1. Select area and time slot.
+
+2. "POST /reserve(Area and Time Slot Details).
+
+3. Check Availability.
+
+4. Area Available.
+
+5. Create Reservation (Status: Pending)
+
+6. Confirm Reservation Created.
+
+7. Select “Pay.”
+
+8. POST / Payment(reservation_id).
+
+9. Process Payment.
+
+10. Payment Approved.
+
+11. Update Reservation = paid.
+
+12. Payment Confirmation.
+
+13. Display Success Message. 
+
 
 
 
