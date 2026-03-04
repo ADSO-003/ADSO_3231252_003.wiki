@@ -11,7 +11,8 @@
 <img width="771" height="664" alt="image" src="https://github.com/user-attachments/assets/9aa89d76-43e7-416f-b312-e449885d0a11" />
 
 # Entity Relationship Diagram (MER)
-<img width="803" height="873" alt="image" src="https://github.com/user-attachments/assets/e2306df2-5490-4f7c-8ade-d8c0e27fb9a1" />
+<img width="1422" height="1004" alt="MER_y drawio" src="https://github.com/user-attachments/assets/73e599ef-1407-4bfe-a7fe-3b1ff4c7b72e" />
+
 
 # Context Diagram (C4 - Level 1)
 <img width="818" height="710" alt="image" src="https://github.com/user-attachments/assets/978ddc7a-1a33-4863-aa79-990d062992a2" />
