@@ -4,8 +4,8 @@
 |-------|--------|
 | *Identifier* | HU-11 |
 | *Name* | User Management |
-| *Description* |  |
-| *Acceptance Criteria* | |
+| *Description* | As the parking system administrator, I want to view, edit, and manage registered users to keep information up-to-date and control access to the system. |
+| *Acceptance Criteria* |  |
 | *Mockups* | |
 | *Author* | ADSO Group 003 |
 
