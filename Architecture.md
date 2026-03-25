@@ -19,53 +19,54 @@
 
 
 # Sequence Diagram / User Log
-<img width="1297" height="755" alt="image" src="https://github.com/user-attachments/assets/bfd99c9a-3de0-479b-9860-7552458a15e6" />
+![WhatsApp Image 2026-03-23 at 10 53 32 AM](https://github.com/user-attachments/assets/670c6ec0-643a-40bf-81f8-ada27fadfc39)
 
-1. “Enter registration details (email, password)”
+1. User Registration Flow
+2. User enters email + password + confirm password
+3. Front end validates password format
+4. Front end compares password and confirm password
+5. Front end shows error if invalid format or passwords do not match
+6. Front end sends POST /registration (email, password) to Backend
+7. Backend verifies if the email exists in Database
+8. Database responds: Mail available
+9. Backend saves user in Database
+10. Database confirms: User created successfully
+11. Backend responds: HTTP 201 – User created
+12. Front end shows: Successful registration
+Alternative flow (error)
+13. Database responds: Email already registered
+14. Backend responds: HTTP 400 – Email already exists
+15. Front end shows: The email is already registered
 
-2. “POST /registration (email, password)”
-
-3. “Check if email exists”
-
-4. “Email available”
-
-5. “Save user”
-
-6. “User created successfully”
-
-7. “HTTP 201 – User created”
-
-8. “Registration successful”
 
 # Sequence diagram / Stay payment
-<img width="1253" height="701" alt="image" src="https://github.com/user-attachments/assets/8b3d1cc3-ff38-401c-9ff4-d84285901d78" />
+![WhatsApp Image 2026-03-23 at 11 38 00 AM](https://github.com/user-attachments/assets/919042e4-1347-44dc-80cb-15db9353dbfd)
 
-1. Select area and time slot.
-
-2. "POST /reserve(Area and Time Slot Details).
-
-3. Check Availability.
-
-4. Area Available.
-
-5. Create Reservation (Status: Pending)
-
-6. Confirm Reservation Created.
-
-7. Select “Pay.”
-
-8. POST / Payment(reservation_id).
-
-9. Process Payment.
-
-10. Payment Approved.
-
-11. Update Reservation = paid.
-
-12. Payment Confirmation.
-
-13. Display Success Message. 
-
-
+Reservation and Payment Flow
+1. User selects area and schedule
+2. Front end sends POST /reserve (location and schedule details) to Backend
+3. Backend checks availability in Database
+4. Database responds: Available area
+5. Backend creates reservation (status: Pending)
+6. Backend responds: HTTP 201 – Reservation created
+7. Front end shows reservation confirmation
+8. User selects "Pay"
+9. Front end sends POST /payment (reservation_id) to Backend
+10. Backend sends request to Payment Gateway
+11. Payment Gateway processes payment
+12. Payment Gateway responds: Payment approved
+13. Backend updates reservation = "Paid" in Database
+14. Backend responds: HTTP 200 – Payment successful
+15. Front end shows payment confirmation
+16. User sees success message
+Alternative flows
+Area not available:
+17. Database responds: Area not available
+18. Backend responds: HTTP 400 – Area not available
+19. Front end shows error message
+Payment failed:
+20. Payment Gateway responds: Payment failed
+21. Backend responds: HTTP 400 – Payment failed
+22. Front end shows error message
 
 
