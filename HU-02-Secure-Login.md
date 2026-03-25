@@ -4,8 +4,8 @@
 |-------|--------|
 | *Identifier* | HU-02 |
 | *Name* | Secure login |
-| *Description* |  |
-| *Acceptance Criteria* | |
+| *Description* | As a parking user/administrator, I want to log in with my username and password to securely access the web system and manage vehicle entry and exit. |
+| *Acceptance Criteria* |  |
 | *Mockups* | |
 | *Author* | ADSO Group 003 |
 
