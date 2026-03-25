@@ -1,8 +1,7 @@
 # SIGMUI – Project Wiki
 
 > **Intelligent Urban Mobility Management System**  
-> ADSO Program – SENA | Group 003 | File 3231252 | Version 1.0
-
+> ADSO Program – SENA | Group 003 | File 3231252 | 
 ---
 
 ## Navigation
