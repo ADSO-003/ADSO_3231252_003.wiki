@@ -4,9 +4,9 @@
 |-------|--------|
 | *Identifier* | HU-08 |
 | *Name* | Reservation History |
-| *Description* |  |
+| *Description* | |
 | *Acceptance Criteria* | |
-| *Mockups* | |
+| *Mockups* |  |
 | *Author* | ADSO Group 003 |
 
 ---
