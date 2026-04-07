@@ -12,7 +12,7 @@ part2:
 <img width="671" height="734" alt="Diagrama Despliegue" src="https://github.com/user-attachments/assets/1a5296b1-7e5c-4b51-a365-0eb7378d332c" />
 
 # Class Diagram
-<img width="771" height="664" alt="image" src="https://github.com/user-attachments/assets/9aa89d76-43e7-416f-b312-e449885d0a11" />
+<img width="575" height="574" alt="image" src="https://github.com/user-attachments/assets/a09d7b99-5da4-47d9-b375-7c1915b5584a" />
 
 # Entity Relationship Diagram (MER)
 <img width="1422" height="1004" alt="MER_y drawio" src="https://github.com/user-attachments/assets/73e599ef-1407-4bfe-a7fe-3b1ff4c7b72e" />
