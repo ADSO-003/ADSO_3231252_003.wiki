@@ -11,11 +11,13 @@ part2:
 <img width="671" height="734" alt="Diagrama Despliegue" src="https://github.com/user-attachments/assets/1a5296b1-7e5c-4b51-a365-0eb7378d332c" />
 
 # Class Diagram
-<img width="575" height="574" alt="image" src="https://github.com/user-attachments/assets/a6164829-93af-49e1-a698-36a980d463b3" />
+<img width="630" height="744" alt="Clases drawio" src="https://github.com/user-attachments/assets/bf91556d-d81e-4a12-bb31-00b44725e88e" />
+
 
 
 # Entity Relationship Diagram (MER)
-<img width="1422" height="1004" alt="MER_y drawio" src="https://github.com/user-attachments/assets/73e599ef-1407-4bfe-a7fe-3b1ff4c7b72e" />
+<img width="1422" height="849" alt="MER_y drawio" src="https://github.com/user-attachments/assets/b899130a-6de0-4c3e-8b36-2b49789c9fea" />
+
 
 
 # Context Diagram (C4 - Level 1)
