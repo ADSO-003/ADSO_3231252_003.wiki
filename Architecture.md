@@ -2,8 +2,12 @@
 <img width="816" height="775" alt="image" src="https://github.com/user-attachments/assets/04f3c66f-7e61-48ec-8017-2ae34f65e677" />
 
 # Component Diagram
-<img width="1148" height="613" alt="Captura de pantalla 2026-03-03 182434" src="https://github.com/user-attachments/assets/d3b5140e-9fc7-444e-bae5-8a4b998d10cb" />
+part1:
+<img width="1671" height="537" alt="Captura de pantalla 2026-04-07 070733" src="https://github.com/user-attachments/assets/f57b17f1-0d08-4e2b-a3db-26772021e83b" />
 
+part2:
+<img width="1810" height="429" alt="image" src="https://github.com/user-attachments/assets/ccc19bfa-5e75-44ec-b42c-e3b1d17df35d" />
+ 
 # Deployment Diagram
 <img width="671" height="734" alt="Diagrama Despliegue" src="https://github.com/user-attachments/assets/1a5296b1-7e5c-4b51-a365-0eb7378d332c" />
 
