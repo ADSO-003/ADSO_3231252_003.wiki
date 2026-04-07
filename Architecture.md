@@ -3,11 +3,10 @@
 
 # Component Diagram
 part1:
-<img width="1671" height="537" alt="Captura de pantalla 2026-04-07 070733" src="https://github.com/user-attachments/assets/f57b17f1-0d08-4e2b-a3db-26772021e83b" />
+<img width="1527" height="439" alt="image" src="https://github.com/user-attachments/assets/afcbe00d-91d3-42b0-9e3b-a05ae8937dcc" />
 
 part2:
-<img width="1810" height="429" alt="image" src="https://github.com/user-attachments/assets/ccc19bfa-5e75-44ec-b42c-e3b1d17df35d" />
- 
+<img width="1884" height="466" alt="image" src="https://github.com/user-attachments/assets/baed445d-6b2e-4a73-bb92-ba3bfedddf77" /> 
 # Deployment Diagram
 <img width="671" height="734" alt="Diagrama Despliegue" src="https://github.com/user-attachments/assets/1a5296b1-7e5c-4b51-a365-0eb7378d332c" />
 
