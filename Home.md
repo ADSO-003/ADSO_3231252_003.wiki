@@ -1,24 +1,35 @@
-# SIGMUI – Project Wiki
+# PARKEA — Smart Parking Reservation System
 
-> **Intelligent Urban Mobility Management System**  
-> ADSO Program – SENA | Group 003 | File 3231252 | 
----
-
-## Navigation
-
-| Section | Description |
-|---------|-------------|
-| [Members](Members) | Team info, roles and contacts |
-| [General Flow Diagram](General-Flow-Diagram) | Complete system flow |
-| [Architecture](Architecture) | N-Tier architecture diagram |
-| [Component Diagram](Component-Diagram) | System component diagram |
-| [Deployment Diagram](Deployment-Diagram) | Infrastructure and nodes |
-| [Class Diagram](Class-Diagram) | Classes and relationships |
-| [Entity-Relationship](ER-Model) | Database ER model |
-| [Context Diagram](Context-Diagram) | C4 Level 1 context |
-| [Sequence Diagrams](Sequence-Diagrams) | Critical process flows |
-| [User Stories](User-Stories) | Backlog with mockups |
+**Program:** ADSO – SENA · **Ficha:** 3231252 · **Group:** 003 · **Year:** 2026
 
 ---
 
-*ADSO Group 003 – SENA · File 3231252 · 2026*
+## 📋 Table of Contents
+
+### User Stories
+- [[User Stories]] — Full backlog with all 23 user stories
+
+### UML Diagrams
+- [[Architecture Diagram]]
+- [[Component Diagram]]
+- [[Deployment Diagram]]
+- [[Class Diagram]]
+- [[Entity-Relationship Model]]
+- [[Context Diagram]]
+- [[Sequence Diagrams]]
+
+### Documentation
+- [[Technical Manual]]
+- [[WCAG Accessibility Report]]
+
+---
+
+## Development Team
+
+| **Name** | **Email** | **Phone** | **Role** | **GitHub** |
+| :---: | :---: | :---: | :---: | :---: |
+| Michael Isaza | maicolisaza06@gmail.com | 3106750623 | Scrum Master | [@MichaellIsaza](https://github.com/MichaellIsaza) |
+| Jhoan Marín | jmarinalzate64@gmail.com | 3227598989 | Full Stack | [@jhoanmarin227](https://github.com/jhoanmarin227) |
+| Stiven Sánchez | jhoanstevem2@gmail.com | 3011915702 | Backend | [@Stiven5-ctrl](https://github.com/Stiven5-ctrl) |
+| David León | leondavid1089@gmail.com | 3001598625 | Frontend | [@David-Leon1089](https://github.com/David-Leon1089) |
+| Jhoan Almario | almario.johan@gmail.com | 3142882611 | Analyst | [@johan_almario](https://github.com/johan_almario) |
