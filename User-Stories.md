@@ -1,5 +1,3 @@
-# User Stories
-
 ## List of User Stories
 
 | Identifier | Name | Description | Responsible |
