@@ -4,7 +4,7 @@
 |-----------|------|-------------|-------------|
 | [[HU-01]] | User Registration | As a new user, I want to register an account so that I can access the PARKEA platform. | @Stiven5-ctrl |
 | [[HU-02]] | Homepage | As a visitor, I want to see a landing page so that I can understand PARKEA and navigate to register or log in. | @Stiven5-ctrl |
-| [[HU-03]] | Homepage — User View | As a logged-in citizen, I want to see my personalized homepage so that I can quickly access my vehicles and reservations. | @Stiven5-ctrl |
+| [[HU-03]] | Homepage — User View | As a logged-in user, I want to see my personalized homepage so that I can quickly access my vehicles and reservations. | @Stiven5-ctrl |
 | [[HU-04]] | Homepage — Admin View | As an administrator, I want to see my admin homepage so that I can quickly access management tools. | @Stiven5-ctrl |
 | [[HU-05]] | User Login | As a registered user, I want to log in securely so that I can access my account. | @johan_almario |
 | [[HU-06]] | Administrator Login | As an administrator, I want to log in through a dedicated panel so that I can manage the system. | @johan_almario |
