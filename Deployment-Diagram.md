@@ -1,1 +1,1 @@
-<img width="671" height="734" alt="Diagrama Despliegue" src="https://github.com/user-attachments/assets/1a5296b1-7e5c-4b51-a365-0eb7378d332c" />
+<img width="896" height="573" alt="image" src="https://github.com/user-attachments/assets/bd15ea82-93eb-46c7-adde-6b778dd5daa0" />
