@@ -1,1 +1,3 @@
-<img width="765" height="841" alt="image" src="https://github.com/user-attachments/assets/4ab7eeb1-1e4d-496d-93d8-7babb2aea9d3" />
+
+<img width="1761" height="1021" alt="Clases drawio" src="https://github.com/user-attachments/assets/a3203309-5cb6-483c-bf7c-554aecff8eea" />
+
