@@ -1,5 +1,4 @@
 version #2
-
 <img width="3648" height="611" alt="Diagrama de estacionamiento (3)" src="https://github.com/user-attachments/assets/f88b931d-d98d-4b94-9405-bb39a2366a08" />
 
 version #1
