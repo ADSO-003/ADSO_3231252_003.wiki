@@ -1,1 +1,3 @@
-<img width="1411" height="832" alt="image" src="https://github.com/user-attachments/assets/0df61468-a687-4a16-8d0f-01d0b6db273e" />
+
+<img width="1422" height="849" alt="MER_y drawio" src="https://github.com/user-attachments/assets/da3aca88-d1f0-4bfb-b7a2-e9de7786a7a1" />
+
